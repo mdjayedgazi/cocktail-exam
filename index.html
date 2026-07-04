@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cocktail Explorer</title>
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top Navbar (Requirement 12) -->
+    <nav class="navbar navbar-dark bg-dark mb-4">
+        <div class="container text-center">
+            <a class="navbar-brand mx-auto fw-bold" href="#">Cocktail Explorer</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Search Section (Requirement 2, 11, 12) -->
+        <div class="row justify-content-center mb-5">
+            <div class="col-md-6">
+                <div class="input-group shadow-sm">
+                    <input type="text" id="search-input" class="form-control" placeholder="Enter drink name..." aria-label="Search for a drink">
+                    <button class="btn btn-primary" type="button" id="search-btn">Search</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content Area (Requirement 4: Two Column Layout) -->
+        <div class="row">
+            <!-- Left Side: Drink cards (8 columns on Desktop) -->
+            <div class="col-lg-8 mb-4">
+                <!-- Loading Spinner (Requirement 9) -->
+                <div id="loading-spinner" class="text-center d-none my-5">
+                    <div class="spinner-border text-primary" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                </div>
+
+                <!-- Drinks Container -->
+                <div id="drinks-container" class="row g-4">
+                    <!-- Cards will be injected here -->
+                </div>
+
+                <!-- No Drinks Found Message (Requirement 2) -->
+                <div id="message-container" class="text-center d-none mt-5">
+                    <h3 class="text-muted">No Drinks Found</h3>
+                </div>
+            </div>
+
+            <!-- Right Side: Selected Group (4 columns on Desktop) -->
+            <div class="col-lg-4">
+                <div class="card shadow-sm sticky-top" style="top: 20px;">
+                    <div class="card-header bg-primary text-white text-center fw-bold">
+                        Selected Group
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title text-center mb-3">Count: <span id="group-count">0</span></h5>
+                        <hr>
+                        <div id="group-list">
+                            <!-- Selected drinks will be injected here -->
+                            <ul class="list-group list-group-numbered">
+                                <!-- List items -->
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer (Requirement 12) -->
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-0">&copy; 2024 Cocktail Explorer. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Details Modal (Requirement 8) -->
+    <div class="modal fade" id="detailsModal" tabindex="-1" aria-labelledby="detailsModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold" id="detailsModalLabel">Drink Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body" id="modal-body">
+                    <!-- Details will be injected here -->
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

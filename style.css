@@ -1,0 +1,85 @@
+/* General Styles */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card Hover Effects (Requirement 19) */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 15px; /* Rounded cards (Requirement 19) */
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+/* Drink Image Styling */
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+/* Typography and Spacing */
+.navbar-brand {
+    letter-spacing: 2px;
+}
+
+.card-title {
+    font-weight: 700;
+    color: #333;
+}
+
+/* Modal Styling (Requirement 8) */
+.modal-content {
+    border-radius: 20px;
+    border: none;
+    overflow: hidden;
+}
+
+.modal-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #eee;
+}
+
+#modal-body img {
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Selected Group List Styling */
+.list-group-item {
+    border: none;
+    padding: 10px 15px;
+    margin-bottom: 5px;
+    background-color: #f1f3f5;
+    border-radius: 10px !important;
+    font-weight: 500;
+}
+
+/* Loading Spinner Center (Requirement 9) */
+#loading-spinner {
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Footer Styling */
+footer {
+    border-top: 1px solid #dee2e6;
+}
+
+/* Utility Classes */
+.text-gradient {
+    background: linear-gradient(45deg, #007bff, #6610f2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
